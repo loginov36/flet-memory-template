@@ -1,0 +1,16 @@
+[project]
+name = "voxtral-transcriptor"
+version = "0.1.0"
+description = "Desktop audio transcription app using Mistral Voxtral API and Flet UI"
+requires-python = ">=3.12"
+dependencies = [
+    "flet>=0.24.0",
+    "mistralai>=1.0.0",
+    "sounddevice>=0.4.6",
+    "soundfile>=0.12.1",
+    "numpy>=1.24.0",
+    "python-dotenv>=1.0.0",
+]
+
+[tool.ruff]
+line-length = 100
